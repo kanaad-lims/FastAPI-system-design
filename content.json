@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "author": "George Orwell",
+        "title": "1984",
+        "content": "A dystopian novel about surveillance, oppression, and the fight for freedom."
+    },
+    {
+        "id": 2,
+        "author": "Harper Lee",
+        "title": "To Kill a Mockingbird",
+        "content": "A young girl witnesses justice, prejudice, and compassion in the American South."
+    },
+    {
+        "id": 3,
+        "author": "J.R.R. Tolkien",
+        "title": "The Hobbit",
+        "content": "A reluctant hobbit embarks on a dangerous quest to reclaim a lost kingdom."
+    },
+    {
+        "id": 4,
+        "author": "F. Scott Fitzgerald",
+        "title": "The Great Gatsby",
+        "content": "A mysterious millionaire pursues a lost love amid the glamour of the Roaring Twenties."
+    },
+    {
+        "id": 5,
+        "author": "Jane Austen",
+        "title": "Pride and Prejudice",
+        "content": "An intelligent young woman navigates love, family, and social expectations."
+    },
+    {
+        "id": 6,
+        "author": "Mary Shelley",
+        "title": "Frankenstein",
+        "content": "A scientist creates life and faces the tragic consequences of his ambition."
+    },
+    {
+        "id": 7,
+        "author": "Herman Melville",
+        "title": "Moby-Dick",
+        "content": "A captain's obsession with a white whale leads his crew toward disaster."
+    },
+    {
+        "id": 8,
+        "author": "Paulo Coelho",
+        "title": "The Alchemist",
+        "content": "A shepherd follows his dreams in search of treasure and self-discovery."
+    },
+    {
+        "id": 9,
+        "author": "J.K. Rowling",
+        "title": "Harry Potter and the Sorcerer's Stone",
+        "content": "A young wizard begins his magical education while uncovering a dark mystery."
+    },
+    {
+        "id": 10,
+        "author": "Dan Brown",
+        "title": "The Da Vinci Code",
+        "content": "A symbologist unravels ancient secrets hidden within famous works of art."
+    },
+    {
+        "id": 11,
+        "author": "Leo Tolstoy",
+        "title": "War and Peace",
+        "content": "Families endure love, loss, and war during Napoleon's invasion of Russia."
+    },
+    {
+        "id": 12,
+        "author": "Mark Twain",
+        "title": "The Adventures of Tom Sawyer",
+        "content": "A mischievous boy finds adventure along the banks of the Mississippi River."
+    },
+    {
+        "id": 13,
+        "author": "Arthur Conan Doyle",
+        "title": "Sherlock Holmes: A Study in Scarlet",
+        "content": "A brilliant detective solves a baffling murder using logic and observation."
+    },
+    {
+        "id": 14,
+        "author": "Bram Stoker",
+        "title": "Dracula",
+        "content": "A group of friends battles a terrifying vampire threatening Victorian England."
+    },
+    {
+        "id": 15,
+        "author": "Aldous Huxley",
+        "title": "Brave New World",
+        "content": "A futuristic society sacrifices individuality for stability and control."
+    },
+    {
+        "id": 16,
+        "author": "Ernest Hemingway",
+        "title": "The Old Man and the Sea",
+        "content": "An aging fisherman wages an epic struggle against a giant marlin."
+    },
+    {
+        "id": 17,
+        "author": "C.S. Lewis",
+        "title": "The Lion, the Witch and the Wardrobe",
+        "content": "Four siblings discover a magical world trapped in an endless winter."
+    },
+    {
+        "id": 18,
+        "author": "Yuval Noah Harari",
+        "title": "Sapiens",
+        "content": "A compelling history of humanity from early evolution to modern civilization."
+    },
+    {
+        "id": 19,
+        "author": "Frank Herbert",
+        "title": "Dune",
+        "content": "A young noble must survive political intrigue on a harsh desert planet."
+    },
+    {
+        "id": 20,
+        "author": "Sun Tzu",
+        "title": "The Art of War",
+        "content": "A timeless guide to strategy, leadership, and the principles of warfare."
+    }
+]

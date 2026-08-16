@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ book.title }}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', path='css/main.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>📚 Book Details</h1>
+</header>
+
+<div class="container">
+
+    <div class="book-card">
+
+        <div class="book-id">
+            Book {{ book.id }}
+        </div>
+
+        <h2 class="book-title">
+            {{ book.title }}
+        </h2>
+
+        <div class="author">
+            by {{ book.author.username if book.author else 'Unknown author' }}
+        </div>
+
+        <p class="description">
+            {{ book.content }}
+        </p>
+
+        <div class="meta">
+            Created: {{ book.date_created }}
+        </div>
+
+        <a href="/">← Back to Home</a>
+
+    </div>
+
+</div>
+
+<footer>
+    FastAPI Book API Demo
+</footer>
+
+</body>
+</html>

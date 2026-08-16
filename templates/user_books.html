@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>User Books</title>
+
+	<link rel="stylesheet" href="{{ url_for('static', path='css/main.css') }}">
+</head>
+
+<body>
+
+<header>
+	<h1>📚 Books</h1>
+</header>
+
+<div class="container">
+
+	{% if user %}
+	<section class="user-header">
+		<h2>Books for {{ user.username }} {% if user.id %}(ID {{ user.id }}){% endif %}</h2>
+		<p>{{ user.email if user.email else '' }}</p>
+	</section>
+	{% else %}
+	<section class="user-header">
+		<h2>Books for user</h2>
+	</section>
+	{% endif %}
+
+	{% if books and books|length > 0 %}
+	<div class="books-grid">
+		{% for book in books %}
+		<article class="book-card">
+			<div class="book-id">Book {{ book.id }}</div>
+			<h3 class="book-title">{{ book.title }}</h3>
+			<div class="author">by {{ book.author.username if book.author else (book.user_id if book.user_id else 'Unknown') }}</div>
+			<p class="description">{{ book.content }}</p>
+			<div class="meta">Created: {{ book.date_created }}</div>
+			<a href="/books/{{ book.id }}">View</a>
+		</article>
+		{% endfor %}
+	</div>
+	{% else %}
+	<div class="empty">
+		<p>No books found for this user.</p>
+	</div>
+	{% endif %}
+
+	<p><a href="/">← Back to Home</a></p>
+
+</div>
+
+<footer>
+	FastAPI Book API Demo
+</footer>
+
+</body>
+</html>
